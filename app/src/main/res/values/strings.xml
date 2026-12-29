@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="button_name">Loopbox save button</string>
+    <string name="button_about">Shows a save button on top of TikTok. When you tap it, Loopbox reads the video\'s title and song on the screen, then presses Share and Save video for you. It only reads TikTok\'s screen, only when you tap, and nothing is sent anywhere.</string>
+</resources>
